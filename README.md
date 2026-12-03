@@ -1,62 +1,22 @@
-### Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I am Houssem 
----
-![GitHub metrics](https://metrics.lecoq.io/H0uss3m)  
----
-![Twitter Follow](https://img.shields.io/twitter/follow/Mr_BenMustapha?label=Follow%20me%20on%20twitter%20%40%20Mr_BenMustapha&style=social)
-![Twitch Status](https://img.shields.io/twitch/status/husamdev?label=Follow%20me%20on%20twitch%20%20%40husamdev&style=social)
-![Profile views](https://gpvc.arturio.dev/H0uss3m)  
+# Houssem Ben Mustapha
 
----
-🔭 I’m currently working on my personel project
+**Développeur front-end senior · React / Next.js**\
+Île-de-France · À la recherche d'un CDI
 
-🌱 I’m currently learning NextJs and Tailwind CSS 
+[LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [CV](https://github.com/H0uss3m/Portfolio/blob/main/public/docs/CV-Houssem-Ben-Mustapha.pdf) · [Email](mailto:hossem.benmustapha@gmail.com)
 
-📫 How to reach me: benmustapha.business@gmail.com 
+Développeur front-end depuis 2019, physicien de formation. Je construis des interfaces React et Next.js, de la plateforme immobilière à l'e-commerce B2B, avec une attention à l'accessibilité (RGAA) et aux Core Web Vitals.
 
-⚡ Fun fact: I am a Physcist who turn up to be a web Developer 
+## Expérience
 
----
+- **Manutan** (consultant Devsling), depuis mars 2024 : refonte e-commerce B2B/B2C en monorepo Turborepo (catalogue, authentification, paiement), revues de code et accompagnement de deux alternants.
+- **EWM**, juin 2021 à janvier 2024 : CRM immobilier, générateur de sites de promotion, application d'assurance et site vitrine full stack (Strapi, GSAP).
+- **MobilePowered**, février 2019 à mars 2020 : applications React pour la Banque de France et un opérateur télécom.
 
-♦️    A Front End Developer specializing in Javascript technologies. Professional experience with the technologies listed in the **toolbox** below.
+## Stack
 
-♦️    I create tech content. mostly about Development and Javascript, but I also talk about other topics than codinug. I'd advise you to subscribe to stay up-to-date!
-
-♦️    I manged to create an online presence with my [Instagram](https://www.instagram.com/husamdev) account and [Twitch](https://www.twitch.tv/husamdev) channel. Looking forward to reaching and helping more people and sharing my knowledge.
+React · Next.js · TypeScript · Tailwind CSS
 
 ---
 
-## 🧰 Toolbox
-
-<img src="https://cdn.worldvectorlogo.com/logos/javascript.svg" alt="JavaScript Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" alt="HTML5 Logo" width="50" height="50"/><img src="https://cdn.worldvectorlogo.com/logos/css3.svg" alt="CSS Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/npm/npm-original-wordmark.svg" alt="NPM Logo" width="50" height="50"/><img src="https://cdn.worldvectorlogo.com/logos/yarn.svg" alt="Yarn Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" alt="React Logo" width="50" height="50"/>
-<img src="https://cdn.worldvectorlogo.com/logos/angular-icon-1.svg" alt="Angular Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" alt="Redux Logo" width="50" height="50"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" alt="NodeJS Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoBD Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original-wordmark.svg" alt="Express Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/gatsby/gatsby-original-wordmark.svg" alt="Gatsby Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" alt="Firebase Logo" width="50" height="50"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/gitlab/gitlab-original-wordmark.svg" alt="Gitlab Logo" width="50" height="50"/><img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" alt="Material UI Logo" width="50" height="50"/>
-
-
----
-
-## &#x1f4c8; My GitHub Stats: 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=H0uss3m)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=H0uss3m)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=H0uss3m)](https://github.com/anuraghazra/github-readme-stats) ![GitHub stats](https://github-readme-stats.vercel.app/api?username=H0uss3m&show_icons=true&count_private=true)  
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=H0uss3m)  
-
-
-
-<!--
-**H0uss3m/H0uss3m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**English:** Senior front-end developer (React / Next.js / TypeScript) based in Île-de-France, looking for a permanent role. Front-end since 2019: B2B e-commerce, real-estate and insurance products.
