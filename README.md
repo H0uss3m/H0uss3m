@@ -9,7 +9,7 @@ Développeur front-end depuis 2019. Je construis des interfaces React et Next.js
 
 ## Expérience
 
-- **Manutan** (consultant Devsling), depuis mars 2024 : refonte e-commerce B2B/B2C en monorepo Turborepo (catalogue, authentification, paiement), revues de code et accompagnement de deux alternants.
+- **Manutan**, depuis mars 2024 : refonte e-commerce B2B/B2C en monorepo Turborepo (catalogue, authentification, paiement), revues de code et accompagnement de deux alternants.
 - **EWM**, juin 2021 à janvier 2024 : CRM immobilier, générateur de sites de promotion, application d'assurance et site vitrine full stack (Strapi, GSAP).
 - **MobilePowered**, février 2019 à mars 2020 : applications React pour la Banque de France et un opérateur télécom.
 
