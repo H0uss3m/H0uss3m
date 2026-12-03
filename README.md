@@ -5,7 +5,7 @@
 
 [LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [CV](https://github.com/H0uss3m/Portfolio/blob/main/public/docs/CV-Houssem-Ben-Mustapha.pdf) · [Email](mailto:hossem.benmustapha@gmail.com)
 
-Développeur front-end depuis 2019, physicien de formation. Je construis des interfaces React et Next.js, de la plateforme immobilière à l'e-commerce B2B, avec une attention à l'accessibilité (RGAA) et aux Core Web Vitals.
+Développeur front-end depuis 2019. Je construis des interfaces React et Next.js, de la plateforme immobilière à l'e-commerce B2B, avec une attention à l'accessibilité (RGAA) et aux Core Web Vitals.
 
 ## Expérience
 
