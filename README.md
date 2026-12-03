@@ -1,22 +1,27 @@
-# Houssem Ben Mustapha
+# Hi, I'm Houssem 👋
 
-**Développeur front-end senior · React / Next.js**\
-Île-de-France · À la recherche d'un CDI
+I studied physics, but code had my attention since high school, so I followed it.
 
-[LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [CV](https://github.com/H0uss3m/Portfolio/blob/main/public/docs/CV-Houssem-Ben-Mustapha.pdf) · [Email](mailto:hossem.benmustapha@gmail.com)
+Physics taught me to ask *why* before *how*. I still work that way: understand the problem, then build something simple that feels good to use.
 
-Développeur front-end depuis 2019. Je construis des interfaces React et Next.js, de la plateforme immobilière à l'e-commerce B2B, avec une attention à l'accessibilité (RGAA) et aux Core Web Vitals.
+## As a developer
 
-## Expérience
+- I enjoy building interfaces with **React, Next.js and TypeScript**
+- I care about speed and accessibility, because real people use what we ship
+- I like code that the next person can read without calling me
+- I work with AI tools like Claude and Cursor
 
-- **Manutan**, depuis mars 2024 : refonte e-commerce B2B/B2C en monorepo Turborepo (catalogue, authentification, paiement), revues de code et accompagnement de deux alternants.
-- **EWM**, juin 2021 à janvier 2024 : CRM immobilier, générateur de sites de promotion, application d'assurance et site vitrine full stack (Strapi, GSAP).
-- **MobilePowered**, février 2019 à mars 2020 : applications React pour la Banque de France et un opérateur télécom.
+## What I work with
 
-## Stack
-
-React · Next.js · TypeScript · Tailwind CSS
+| Area | Tools |
+| --- | --- |
+| Core | TypeScript · JavaScript · React · Next.js |
+| UI & animation | Tailwind CSS · GSAP · Framer Motion |
+| State, data & forms | Redux · Zustand · SWR · React Hook Form · NextAuth |
+| CMS & commerce | Strapi · Contentful · commercetools |
+| Testing | Vitest · React Testing Library |
+| Tooling | Turborepo · Git |
 
 ---
 
-**English:** Senior front-end developer (React / Next.js / TypeScript) based in Île-de-France, looking for a permanent role. Front-end since 2019: B2B e-commerce, real-estate and insurance products.
+Say hello: [LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [Email](mailto:hossem.benmustapha@gmail.com)
