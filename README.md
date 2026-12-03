@@ -24,4 +24,4 @@ Physics taught me to ask *why* before *how*. I still work that way: understand t
 
 ---
 
-Say hello: [Portfolio](https://portfolio-eight-kappa-4q56orf3it.vercel.app/fr) · [LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [Email](mailto:hossem.benmustapha@gmail.com)
+Say hello: [Portfolio](https://houssembenmustapha.vercel.app/) · [LinkedIn](https://linkedin.com/in/houssem-ben-mustapha-00a8b1121) · [Email](mailto:hossem.benmustapha@gmail.com)
